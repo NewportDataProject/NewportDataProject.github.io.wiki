@@ -6,3 +6,6 @@ Starting this page as a simple index of data repositories for incorporation into
 * [data.mil](http://www.data.mil)
 * [Providence Data Portal](http://data.providenceri.gov)
 * [Fish Data](https://safis.accsp.org:8443/accsp_prod/f?p=1490:1:11653114623837:::::)
+* [USDA/NASS QuickStats](https://quickstats.nass.usda.gov/)
+* [WorldBank](http://data.worldbank.org/)
+* [USDA Economic Research Service](https://www.ers.usda.gov/data-products/)

@@ -9,3 +9,4 @@ Starting this page as a simple index of data repositories for incorporation into
 * [USDA/NASS QuickStats](https://quickstats.nass.usda.gov/)
 * [WorldBank](http://data.worldbank.org/)
 * [USDA Economic Research Service](https://www.ers.usda.gov/data-products/)
+* [FiveThirtyEight Data](https://github.com/NewportDataProject/fivethirtyeight_data)

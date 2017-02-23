@@ -10,3 +10,5 @@ Starting this page as a simple index of data repositories for incorporation into
 * [WorldBank](http://data.worldbank.org/)
 * [USDA Economic Research Service](https://www.ers.usda.gov/data-products/)
 * [FiveThirtyEight Data](https://github.com/NewportDataProject/fivethirtyeight_data)
+* [Global Historical Climatology Network (GHCN)](https://www.ncdc.noaa.gov/data-access/land-based-station-data/land-based-datasets/global-historical-climatology-network-ghcn)
+* [NOAA National Climactic Data Center Data Access](https://www.ncdc.noaa.gov/data-access)

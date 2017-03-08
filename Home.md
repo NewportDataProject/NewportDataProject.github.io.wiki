@@ -14,3 +14,4 @@ Starting this page as a simple index of data repositories for incorporation into
 * [NOAA National Climactic Data Center Data Access](https://www.ncdc.noaa.gov/data-access)
 * [Newport Open Tree Map](https://www.opentreemap.org/rhodytrees/map/?z=11/41.5900/-71.3253)
 * [Census Bureau Tiger Data](https://www.census.gov/geo/maps-data/data/tiger.html)
+* [BEACHSAMP Sea Level Rise Shapefiles](http://www.rigis.org/data/stormtools)

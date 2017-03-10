@@ -15,3 +15,7 @@ Starting this page as a simple index of data repositories for incorporation into
 * [Newport Open Tree Map](https://www.opentreemap.org/rhodytrees/map/?z=11/41.5900/-71.3253)
 * [Census Bureau Tiger Data](https://www.census.gov/geo/maps-data/data/tiger.html)
 * [RIGIS Data](http://www.rigis.org/data) including [BEACHSAMP Sea Level Rise Shapefiles](http://www.rigis.org/data/stormtools)
+
+Another aggregation of sources (and I'm guessing there are many, many more):
+
+* https://github.com/caesar0301/awesome-public-datasets

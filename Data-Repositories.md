@@ -1,6 +1,4 @@
-# Newport Data Project
-
-## Data Repositories
+## Data Repository List
 
 This is a simple list of existing data repositories and portals. Please add any datasets you find.
 

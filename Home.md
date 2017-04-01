@@ -1,6 +1,8 @@
-Welcome to the NewportDataProject.github.io wiki!
+# Newport Data Project
 
-Starting this page as a simple index of data repositories for incorporation into the real site later:
+## Data Repositories
+
+This is a simple list of existing data repositories and portals. Please add any datasets you find.
 
 * [data.gov](http://www.data.gov)
 * [data.mil](http://www.data.mil)
@@ -20,4 +22,3 @@ Starting this page as a simple index of data repositories for incorporation into
 Another aggregation of sources (and I'm guessing there are many, many more):
 
 * https://github.com/caesar0301/awesome-public-datasets
-* https://github.com/fivethirtyeight/data

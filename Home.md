@@ -20,3 +20,4 @@ Starting this page as a simple index of data repositories for incorporation into
 Another aggregation of sources (and I'm guessing there are many, many more):
 
 * https://github.com/caesar0301/awesome-public-datasets
+* https://github.com/fivethirtyeight/data
